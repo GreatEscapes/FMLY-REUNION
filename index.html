@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Kalkan to Cappadocia · Our Türkiye Trip">
+<meta property="og:description" content="18–31 December 2026: villa days in Kalkan, rock churches and snow in Cappadocia. Tap to open the trip app.">
+<meta property="og:image" content="https://greatescapes.github.io/FMLY-REUNION/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://greatescapes.github.io/FMLY-REUNION/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B7A84">
+<link rel="apple-touch-icon" href="img/og.jpg">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px)}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Türkiye Family Trip</title>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&family=Caveat:wght@600;700&display=swap">
+<style id="css">
+/* Layout: an app-like travel companion. Photo hero, swipeable full-photo day cards, then practical tabs. Bottom nav on phones. */
+:root{
+  --bg:#EEF5F4; --card:#FFFFFF; --ink:#16263B; --soft:#5A6B7C; --line:#D3E1E3;
+  --sea:#0B7A84; --sea-2:#DDF0F1; --tuff:#C9693A; --tuff-2:#F8E5DA; --sun:#F2B934; --sun-2:#FDF2D2;
+  --pine:#2E6B4E; --pine-2:#DDEEE4; --rose:#D24A60; --snow:#3B78AE;
+  --shadow:0 12px 28px -14px rgba(22,38,59,.45);
+  --display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+  --body:"Nunito Sans","Segoe UI",system-ui,sans-serif;
+  --hand:"Caveat","Segoe Print","Comic Sans MS",cursive;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1A27; --card:#172636; --ink:#EAF1F6; --soft:#A5B5C4; --line:#28394D;
+  --sea:#53C6CF; --sea-2:#123640; --tuff:#E7915F; --tuff-2:#3A2519; --sun:#F5C75A; --sun-2:#3A3018;
+  --pine:#8FCBAA; --pine-2:#173226; --rose:#F07B8E; --snow:#86B8E3;
+  --shadow:0 12px 28px -14px rgba(0,0,0,.8); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1A27; --card:#172636; --ink:#EAF1F6; --soft:#A5B5C4; --line:#28394D;
+  --sea:#53C6CF; --sea-2:#123640; --tuff:#E7915F; --tuff-2:#3A2519; --sun:#F5C75A; --sun-2:#3A3018;
+  --pine:#8FCBAA; --pine-2:#173226; --rose:#F07B8E; --snow:#86B8E3;
+  --shadow:0 12px 28px -14px rgba(0,0,0,.8); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0}
+a{color:var(--sea);font-weight:800}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hand{font-family:var(--hand);font-weight:700}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,640px);display:grid;align-items:end;background:#123 center/cover no-repeat;color:#fff;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,18,30,.05) 30%,rgba(8,18,30,.72))}
+.hero .wrap{width:100%;padding-block:28px 26px;display:grid;gap:10px}
+.kick{font-family:var(--hand);font-size:1.7rem;color:var(--sun);transform:rotate(-2deg);display:inline-block}
+.hero h1{font-size:clamp(2.6rem,10vw,5.6rem);font-weight:800;letter-spacing:-.02em;text-shadow:0 3px 20px rgba(0,0,0,.35)}
+.hero h1 em{font-style:normal;color:#9FE6EC}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.94);color:#16263B;border-radius:999px;padding:5px 12px;font-weight:800;font-size:.86rem}
+.chip.sun{background:var(--sun);color:#16263B}
+.count{font-weight:800;font-size:1.05rem;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+
+/* announcement */
+.announce{margin-top:-18px;position:relative;z-index:2}
+.announce .in{background:var(--sun-2);border:2px solid var(--sun);border-radius:16px;padding:12px 16px;display:grid;gap:2px;box-shadow:var(--shadow)}
+.announce b{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tuff)}
+.announce p{white-space:pre-wrap;font-weight:700}
+.announce small{color:var(--soft)}
+
+/* shortcuts */
+.shortcuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:10px;padding-block:20px 4px}
+.sc{display:grid;place-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 6px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.9rem;box-shadow:var(--shadow)}
+.sc span{font-size:1.4rem}
+
+/* sections */
+.sec{padding-block:40px 0;display:grid;gap:16px;scroll-margin-top:12px}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sec-h .hand{font-size:1.5rem;color:var(--tuff);display:block}
+.sec-h h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:800}
+.lead{color:var(--soft);max-width:62ch}
+
+/* now card */
+.now{display:grid;grid-template-columns:120px 1fr;gap:14px;background:var(--card);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.now .ph{background:#234 center/cover}
+.now .bd{padding:14px 16px 14px 0;display:grid;gap:4px;min-width:0}
+.now small{font-weight:800;color:var(--tuff);letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+.now h3{font-size:1.35rem}
+
+/* day tabs + carousel */
+.datebar{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.datebar::-webkit-scrollbar{display:none}
+.dt{flex:none;display:grid;place-items:center;min-width:56px;padding:6px 8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);line-height:1.1}
+.dt b{font-family:var(--display);font-size:1.25rem}
+.dt span{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.dt.cap{border-color:var(--tuff)}
+.dt.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.dt.on span{color:#E6FAFB}
+.dt.today{box-shadow:0 0 0 3px var(--sun)}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;align-items:start;scrollbar-width:none;overscroll-behavior-x:contain}
+.days::-webkit-scrollbar{display:none}
+.day{scroll-snap-align:start;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);min-width:0}
+.dphoto{position:relative;min-height:min(62vh,520px);background:#1d2f40 center/cover no-repeat;display:grid;align-items:end;color:#fff;isolation:isolate}
+.dphoto::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,18,30,0) 40%,rgba(8,18,30,.78))}
+.dphoto .cap{padding:18px 18px 16px;display:grid;gap:6px}
+.dphoto .row{display:flex;gap:12px;align-items:center}
+.stamp{flex:none;display:grid;place-items:center;width:66px;height:66px;border:3px dashed #fff;border-radius:12px;transform:rotate(-6deg);text-align:center;line-height:1;font-family:var(--display);background:rgba(0,0,0,.15)}
+.stamp b{font-size:1.7rem;display:block}
+.stamp span{font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:var(--body)}
+.dphoto h3{font-size:clamp(1.6rem,5.4vw,2.4rem);font-weight:800;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.mood{font-family:var(--hand);font-size:1.45rem;color:#FCE3A2;line-height:1.1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.74rem;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--pine);color:#fff}
+.tag.must{background:var(--rose)}.tag.snow{background:var(--snow)}.tag.rest{background:var(--sun);color:#16263B}.tag.trav{background:var(--tuff)}.tag.pray{background:var(--pine)}.tag.chg{background:#fff;color:var(--rose)}
+.dbody{padding:18px;display:grid;gap:14px}
+.daynote{background:var(--sun-2);border-left:5px solid var(--sun);border-radius:10px;padding:10px 12px;font-weight:700;white-space:pre-wrap}
+.plan{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan li{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start}
+.plan time{font-weight:800;font-variant-numeric:tabular-nums;color:var(--sea);font-size:.92rem;padding-top:1px}
+.tip{font-size:.92rem;color:var(--soft)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:7px 13px;font-weight:800;font-size:.86rem;text-decoration:none;border:0;line-height:1.2}
+.pill.map{background:var(--sea);color:#fff}
+.pill.tel{background:var(--sun);color:#16263B}
+.pill.wa{background:#25D366;color:#08321A}
+.pill.ghost{background:var(--sea-2);color:var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.strip figure{margin:0;display:grid;gap:4px;min-width:0}
+.strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;background:var(--sea-2)}
+.strip figcaption{font-size:.78rem;font-weight:700;color:var(--soft);line-height:1.2}
+.navrow{display:flex;justify-content:space-between;gap:10px}
+.navrow button{background:var(--sea-2);color:var(--ink);border:0;border-radius:999px;padding:8px 14px;font-weight:800}
+
+/* bookings */
+.bks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
+.bk{background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;gap:8px;align-content:start;min-width:0}
+.bk .top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.bk h3{font-size:1.12rem;font-family:var(--body);font-weight:800}
+.bk .when{font-weight:800;color:var(--sea);font-size:.92rem}
+.st{flex:none;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.st.ok{background:var(--pine-2);color:var(--pine)}
+.st.wait{background:var(--tuff-2);color:var(--tuff)}
+.ref{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;background:var(--sea-2);padding:4px 8px;border-radius:8px;overflow-wrap:anywhere}
+.bk p{font-size:.95rem;overflow-wrap:anywhere}
+.bk p.via{font-size:.85rem;color:var(--soft)}
+.sites{display:flex;flex-wrap:wrap;gap:8px}
+.site{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.88rem;min-width:0}
+.site b{display:block;font-size:.95rem}
+
+/* phones */
+.phones{display:grid;gap:8px}
+.ph-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.ph-row b{display:block}
+.ph-row .num{font-variant-numeric:tabular-nums;font-weight:800;color:var(--sea);user-select:all}
+.ph-row small{color:var(--soft)}
+.ph-act{display:flex;gap:6px}
+.ph-act button,.ph-act a{border:0;border-radius:10px;padding:8px 10px;font-weight:800;font-size:.82rem;text-decoration:none}
+.copy{background:var(--sea-2);color:var(--ink)}
+.wa2{background:#25D366;color:#08321A}
+
+/* flights */
+.fls{display:grid;gap:10px}
+.fl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:var(--card);border-radius:14px;padding:12px 16px;border-left:6px solid var(--sea);box-shadow:var(--shadow)}
+.fl.h{border-left-color:var(--tuff)}
+.fl .d{font-family:var(--display);font-weight:800;font-size:1.05rem;grid-row:span 2;min-width:64px}
+.fl b{font-weight:800}
+.fl span{color:var(--soft);font-size:.92rem}
+
+/* villa */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:150px;gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px;background:var(--sea-2)}
+.gal img:first-child{grid-row:span 2}
+@media (max-width:640px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:120px}.gal img:first-child{grid-column:span 2;grid-row:span 2}}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:8px 12px;font-weight:800;font-size:.9rem}
+
+/* info */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.box{background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;gap:10px;align-content:start;min-width:0}
+.box h3{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-family:var(--body);font-weight:800}
+.box dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.box dt{font-weight:800}
+.box dd{margin:0;color:var(--soft)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.foodpics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.foodpics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.catbox{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center}
+.catbox img{width:90px;height:90px;object-fit:cover;border-radius:50%}
+footer{padding-block:40px 20px;text-align:center;font-family:var(--hand);font-size:1.6rem;color:var(--sea)}
+footer small{display:block;font-family:var(--body);font-size:.78rem;color:var(--soft)}
+
+/* bottom nav */
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px max(10px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));display:flex;justify-content:space-around}
+.bnav a{display:grid;place-items:center;gap:0;text-decoration:none;color:var(--soft);font-size:.72rem;font-weight:800;padding:4px 8px;border-radius:10px}
+.bnav a span{font-size:1.25rem}
+.bnav a:hover{color:var(--sea)}
+
+/* editor */
+.editbtn{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:21;background:var(--tuff);color:#fff;border:0;border-radius:999px;padding:12px 18px;font-weight:800;box-shadow:var(--shadow)}
+.sheet{position:fixed;inset:0;z-index:30;background:rgba(8,18,30,.55);display:grid;align-items:end}
+.sheet .pane{background:var(--bg);max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:grid;gap:16px;max-width:900px;width:100%;margin:0 auto}
+.pane h2{font-size:1.6rem}
+.pane h3{font-size:1rem;font-family:var(--body);font-weight:800;margin-top:6px}
+.pane label{display:grid;gap:4px;font-weight:800;font-size:.85rem;color:var(--soft)}
+.pane textarea,.pane input,.pane select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;width:100%;min-width:0}
+.pane textarea{min-height:70px;resize:vertical}
+.erow{display:grid;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.erow .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:520px){.erow .g2{grid-template-columns:1fr}}
+.ebar{position:sticky;bottom:-24px;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;background:var(--bg);padding-block:12px}
+.ebar button{border:0;border-radius:999px;padding:10px 18px;font-weight:800}
+.save{background:var(--sea);color:#fff}
+.cancel{background:var(--line);color:var(--ink)}
+.emsg{font-weight:800;color:var(--tuff)}
+.swapbtn{justify-self:start;background:var(--sea-2);border:0;border-radius:999px;padding:6px 12px;font-weight:800;color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){.days{scroll-behavior:smooth}}
+
+/* packing (before we fly) */
+.bags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.bag{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:var(--shadow);display:grid;gap:2px}
+.bag b{font-family:var(--display);font-size:clamp(1.5rem,6vw,2rem);line-height:1;color:var(--sea)}
+.bag span{font-weight:800}.bag small{color:var(--soft)}
+.bag.hz b{color:var(--tuff)}
+.packbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:800}
+.packbar .track{flex:1 1 180px;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.packbar .fill{height:100%;background:var(--pine);width:0;transition:width .3s}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;align-items:start}
+.pk{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);min-width:0}
+.pk summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;gap:10px;font-weight:800}
+.pk summary::-webkit-details-marker{display:none}
+.pk summary .n{margin-left:auto;font-size:.85rem;color:var(--soft);background:var(--sea-2);border-radius:99px;padding:2px 10px}
+.pk summary .n.done{background:var(--pine-2);color:var(--pine)}
+.pk summary::after{content:"▾";color:var(--soft);transition:transform .2s}
+.pk[open] summary::after{transform:rotate(180deg)}
+.pk ul{list-style:none;margin:0;padding:0 16px 14px;display:grid;gap:2px}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;padding:7px 0;border-top:1px dashed var(--line);cursor:pointer}
+.ck input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pine)}
+.ck input:checked+span{color:var(--soft);text-decoration:line-through}
+.ck small{display:block;color:var(--soft);font-size:.85rem}
+
+/* countdown to take-off: a crimson flying carpet with a kilim border, white tiles, and a fez on the corner */
+.cdwrap{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:max(14px,env(safe-area-inset-left,0px));z-index:3;display:grid;gap:6px;
+ background:#8E0C1E;border-radius:6px;padding:12px 14px 12px;color:#fff;
+ box-shadow:0 18px 22px -14px rgba(0,0,0,.7),inset 0 0 0 4px #8E0C1E,inset 0 0 0 6px #E9C46A,inset 0 0 0 9px #8E0C1E,inset 0 0 0 10px rgba(255,255,255,.55);
+ animation:carpet 4s ease-in-out infinite}
+.cdwrap::before,.cdwrap::after{content:"";position:absolute;top:6px;bottom:6px;width:7px;background:repeating-linear-gradient(180deg,#F3E6C8 0 3px,transparent 3px 6px)}
+.cdwrap::before{left:-7px}.cdwrap::after{right:-7px}
+.cdwrap .kilim{position:absolute;left:10px;right:10px;height:6px;background:linear-gradient(135deg,transparent 33%,#E9C46A 33% 66%,transparent 66%) 0 0/10px 6px repeat-x;opacity:.9}
+.cdwrap .kilim.t{top:10px}.cdwrap .kilim.b{bottom:10px}
+.cdl{font-family:var(--hand);font-size:1.2rem;line-height:1;color:#fff;margin:4px 0 0;padding-left:2px}
+.cd{display:flex;gap:5px;margin-bottom:4px}
+.cd div{background:#fff;color:#8E0C1E;border-radius:8px;padding:5px 4px 4px;min-width:46px;text-align:center}
+.cd b{display:block;font-family:var(--display);font-size:clamp(1.25rem,5.5vw,1.7rem);line-height:1;font-variant-numeric:tabular-nums}
+.cd span{font-size:.58rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#5A2A30}
+.fez{position:absolute;top:-17px;right:-9px;width:34px;height:34px;transform:rotate(16deg);transform-origin:50% 100%}
+.fez .tassel{transform-origin:20px 6px;animation:tassel 2.2s ease-in-out infinite}
+.cdwrap.hot .cd div{background:#E30A17;color:#fff}.cdwrap.hot .cd span{color:#FFE3E3}
+.cdwrap.fire{animation:carpet 4s ease-in-out infinite,cdglow 1.6s ease-in-out infinite}
+@keyframes carpet{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-4px) rotate(1deg)}}
+@keyframes tassel{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(14deg)}}
+@keyframes cdglow{50%{filter:drop-shadow(0 0 10px rgba(255,60,60,.8))}}
+@media (prefers-reduced-motion:reduce){.cdwrap,.cdwrap.fire,.fez .tassel{animation:none}}
+</style>
+<div id="app"></div>
+<script type="application/json" id="state">{"v": 1, "announce": {"text": "Plan update: our Kayseri flight is now 10:55 on the 26th, so we leave the villa at 04:00 that day. Düden Falls moves to Day 1, with a slow scenic drive to Kalkan.\n\nNew: a packing checklist at the top of the app. It disappears once we land.", "at": "1 Dec"}, "updated": "1 December 2026", "img": {"altinkoy": "img/altinkoy.jpg", "avanos": "img/avanos.jpg", "belisirma": "img/belisirma.jpg", "bfly": "img/bfly.jpg", "bk1": "img/bk1.jpg", "bk2": "img/bk2.jpg", "bluecave2": "img/bluecave2.jpg", "castle": "img/castle.jpg", "cat": "img/cat.jpg", "dark_church": "img/dark_church.jpg", "devrent": "img/devrent.jpg", "duden2": "img/duden2.jpg", "ele_dining": "img/ele_dining.jpg", "ele_house": "img/ele_house.jpg", "ele_living": "img/ele_living.jpg", "ele_night": "img/ele_night.jpg", "ele_pool": "img/ele_pool.jpg", "ele_twin": "img/ele_twin.jpg", "garden": "img/garden.jpg", "gondola": "img/gondola.jpg", "hammam": "img/hammam.jpg", "hero": "img/hero.jpg", "islamlar": "img/islamlar.jpg", "kalkan_hill": "img/kalkan_hill.jpg", "kaputas": "img/kaputas.jpg", "kas": "img/kas.jpg", "kayakoy": "img/kayakoy.jpg", "kaymakli": "img/kaymakli.jpg", "limanagzi": "img/limanagzi.jpg", "manti": "img/manti.jpg", "mosque_day": "img/mosque_day.jpg", "mosque_night": "img/mosque_night.jpg", "oludeniz": "img/oludeniz.jpg", "p19": "img/p19.jpg", "p20": "img/p20.jpg", "p21": "img/p21.jpg", "p22": "img/p22.jpg", "p23": "img/p23.jpg", "p24": "img/p24.jpg", "p25": "img/p25.jpg", "p26": "img/p26.jpg", "p27": "img/p27.jpg", "p28": "img/p28.jpg", "p29": "img/p29.jpg", "p30": "img/p30.jpg", "p31": "img/p31.jpg", "pasabag": "img/pasabag.jpg", "patara": "img/patara.jpg", "pigeon": "img/pigeon.jpg", "sak_gorge": "img/sak_gorge.jpg", "sak_pool": "img/sak_pool.jpg", "sak_rock": "img/sak_rock.jpg", "snowcones": "img/snowcones.jpg", "snowstreet": "img/snowstreet.jpg", "sunset_terrace": "img/sunset_terrace.jpg", "trout": "img/trout.jpg", "tuz": "img/tuz.jpg", "uchisar": "img/uchisar.jpg"}, "schedule": {}, "dayNotes": {}, "bookings": [{"id": "fl-out", "icon": "✈️", "title": "SunExpress XQ209 · Dubai → Antalya", "when": "Sat 19 Dec · 03:50 → 07:45", "status": "confirmed", "ref": "", "phone": "", "detail": "After collecting the car, pick Hudhaifah up from his hotel.", "map": "", "via": "Gotogate"}, {"id": "fl-home", "icon": "✈️", "title": "AJet VF549 · Ankara → Dubai", "when": "Thu 31 Dec · 23:25", "status": "confirmed", "ref": "", "phone": "", "detail": "From Ankara Esenboğa (ESB). Be at the airport by about 20:30.", "map": "Ankara Esenboğa Airport", "via": "Trip.com"}, {"id": "hud-fl", "icon": "✈️", "title": "Hudhaifah · Lufthansa", "when": "Out Fri 18 Dec · home Thu 31 Dec", "status": "confirmed", "ref": "", "phone": "", "detail": "Out: LH953 Birmingham 08:25 → Frankfurt 11:00, LH9594 (SunExpress) Frankfurt 13:45 → Antalya 19:15, Terminal 2. Home: LH9589 (SunExpress) Ankara 07:00 → Frankfurt 08:50, LH9432 Frankfurt 16:25 → Birmingham 17:05. One ticket: bags go straight through.", "map": "", "via": "Gotogate"}, {"id": "hud-hotel", "icon": "🏨", "title": "Elysium Deluxe Suites, Antalya", "when": "Hudhaifah · Fri 18 → Sat 19 Dec", "status": "confirmed", "ref": "", "phone": "+90 533 918 88 60", "detail": "Göksu, Kepez, about 12 minutes from the airport. Breakfast from 07:00 and Wi-Fi included. Non-refundable. Check the exact address pin with the hotel.", "map": "Elysium Deluxe Suites Göksu Kepez Antalya", "via": "Agoda"}, {"id": "hud-pickup", "icon": "🚖", "title": "Airport pickup for Hudhaifah", "when": "Fri 18 Dec · after 19:15 landing", "status": "awaiting", "ref": "", "phone": "", "detail": "Driver with a name sign from Antalya Terminal 2 to Elysium.", "map": ""}, {"id": "villa", "icon": "🏡", "title": "Villa Elegance, Kalkan", "when": "Sat 19 → Sat 26 Dec · in 15:00, out 10:00", "status": "confirmed", "ref": "Baransel Villas", "phone": "+90 532 542 26 29", "detail": "Kızıltaş, about 1 km above Kalkan town. Ask Baransel to heat the indoor pool 3 days before arrival.", "map": "Villa Elegance Kalkan Baransel Villas", "via": "Baransel Villas (direct)"}, {"id": "cars", "icon": "🚗", "title": "Hire car", "when": "Sat 19 → Sat 26 Dec · Antalya airport", "status": "awaiting", "ref": "", "phone": "", "detail": "Return it at Antalya airport on the 26th.", "map": ""}, {"id": "boat", "icon": "⛵", "title": "Blue Cave boat", "when": "Thu 24 Dec · 09:00, Kalkan harbour", "status": "awaiting", "ref": "Limancepte", "phone": "+90 552 822 37 83", "detail": "Small private boat; book a day ahead, calm sea only.", "map": "Kalkan Limanı"}, {"id": "to-cap", "icon": "✈️", "title": "Pegasus PC3502 Antalya → Kayseri", "when": "Sat 26 Dec · 10:55", "status": "awaiting", "ref": "", "phone": "", "detail": "Leave the villa at 04:00 and return the car at Antalya airport by about 08:00. Then the minibus from Kayseri to Uçhisar (about 1¼ hours).", "map": "Antalya Airport"}, {"id": "cap-hotel", "icon": "🎈", "title": "Cappadocia Golden Elite, Uçhisar", "when": "Sat 26 → Wed 30 Dec · in after 14:00, out 11:00–11:30", "status": "confirmed", "ref": "", "phone": "+90 531 719 49 06", "detail": "Yukarı Mah., Emmioğlu Sk. No: 1, Uçhisar, Nevşehir. Free cancellation before 19 Dec. Ask for low-floor rooms, an early tea on balloon mornings, and whether they can arrange the Kayseri airport pickup.", "map": "Cappadocia Golden Elite Emmioğlu Sk 1 Uçhisar", "via": "Trip.com"}, {"id": "cap-van", "icon": "🚐", "title": "Cappadocia minibus with driver", "when": "Sat 26 → Wed 30 Dec", "status": "awaiting", "ref": "", "phone": "", "detail": "Kayseri pickup, the Erciyes day and the drive to Ankara on the 30th. Room for everyone and the luggage.", "map": ""}, {"id": "ank-hotel", "icon": "🏨", "title": "Hotel near Ankara airport", "when": "Wed 30 → Thu 31 Dec", "status": "awaiting", "ref": "", "phone": "", "detail": "Keep a room until 20:00 on the 31st. Hudhaifah's taxi at 04:00.", "map": ""}]}</script>
+<script id="appjs">
+(function(){
+"use strict";
+var S = JSON.parse(document.getElementById("state").textContent);
+var TZ = "Europe/Istanbul";
+var DATES = ["2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"];
+var CAP_FROM = "2026-12-26";
+
+function M(q,label){return {q:q,label:label};}
+function T(num,label,wa){return {num:num,label:label,wa:!!wa};}
+
+/* Plans: each day shows one plan; moving a plan to another date moves its photo with it. */
+var PLANS = {
+ h18:{title:"Hudhaifah flies in",mood:"one night in Antalya, ahead of the family",bg:"hero",tags:[["Hudhaifah","trav"]],
+  plan:[["19:15","Hudhaifah lands in Antalya (Terminal 2) on LH9594 from Frankfurt."],["~20:00","Driver with a name sign takes him to Elysium Deluxe Suites, about 12 minutes away."],["21:00","Dinner: Şişçi Hilmi kebab house nearby (open till 23:00), or ask reception to order in."],["","He pays for dinner himself. Option: Cajun Corner next door for chicken tenders (open till 01:00)."],["","Early night. He waits at the hotel tomorrow; the family picks him up after collecting the car."]],
+  places:[M("Antalya Airport Terminal 2","Antalya Airport T2"),M("Elysium Deluxe Suites Göksu Kepez Antalya","Elysium hotel"),M("Şişçi Hilmi Göksu Kepez Antalya","Şişçi Hilmi")],
+  phones:[T("+90 533 918 88 60","Elysium hotel",true),T("+90 533 749 85 71","Şişçi Hilmi")],strip:[]},
+ a19:{title:"Hello, Türkiye! Waterfalls and the coast road",mood:"two waterfalls, a riverside lunch and sea views all the way",bg:"p26",tags:[["Arrival","trav"],["Scenic drive","pine"]],
+  plan:[["07:45","Land in Antalya on SunExpress XQ209. Collect the hire car."],["09:00","Pick up Hudhaifah from Elysium hotel in Kepez."],["09:05","Optional 10-minute photo stop at Upper Düden Falls, 5 minutes from his hotel."],["09:30","Big Turkish breakfast at Kahvaltı Noktası, Kızılsaray (about 20 minutes): cheeses, olives, eggs, honey and cream, and fresh bread. A platter is ₺650 (AED 48) and serves 2–3. Book a table: Saturday is busy."],["11:00","Lower Düden Falls in Lara (15 minutes): the whole river drops off a cliff into the sea. Walk the clifftop path, about 45 minutes."],["13:30","Lunch at Ulupınar, about 1½ hours west past Kemer: tables over a rushing stream in the forest, with trout, grilled lamb, ducks and peacocks. We pray Dhuhr here."],["16:00","Finike: stretch your legs by the harbour, with fresh orange juice from the roadside stalls (it's orange season). Asr here."],["17:30","Kaş viewpoint at sunset (about 17:50), looking over Kaş and the islands. Maghrib, then 35 minutes on to the villa."],["18:30","Villa Elegance. Dinner in, warm pool, early night."]],
+  tip:"We've been up all night, so anyone can nap in the car between stops. Ask Baransel to leave bread, eggs, milk and water at the villa. Shorter version: skip Ulupınar and lunch at Şişçi Hasan in Finike instead (simple köfte and tahini piyaz, about 14:30). That puts us at the villa by 17:30, with Kaputaş in daylight.",
+  places:[M("Elysium Deluxe Suites Göksu Kepez Antalya","Elysium hotel"),M("Düden Şelalesi Parkı Varsak Kepez","Upper Düden Falls"),M("Kahvaltı Noktası Kızılsaray Muratpaşa Antalya","Kahvaltı Noktası (breakfast)"),M("Aşağı Düden Şelalesi Lara Antalya","Lower Düden Falls"),M("Şelale Restaurant Ulupınar Kemer","Ulupınar: Şelale"),M("Çağlayan Restaurant Ulupınar Kemer","Ulupınar: Çağlayan"),M("Şişçi Hasan Finike","Şişçi Hasan, Finike"),M("36.2934,30.1510","Finike harbour · GPS 36.2934, 30.1510"),M("36.20419,29.64218","Kaş viewpoint · GPS 36.2042, 29.6422"),M("Villa Elegance Kalkan Baransel Villas","Villa Elegance")],
+  phones:[T("+90 542 533 76 55","Kahvaltı Noktası (book breakfast)",true),T("+90 242 825 00 25","Şelale, Ulupınar"),T("+90 242 825 01 12","Çağlayan, Ulupınar"),T("+90 541 223 66 77","Şişçi Hasan, Finike"),T("+90 532 542 26 29","Baransel Villas",true)],strip:["duden2","kas","kalkan_hill"]},
+ b20:{title:"Slow Sunday, Kaş at sunset",mood:"a lie-in, then harbour lanes at golden hour",bg:"kas",tags:[["Easy day","rest"]],
+  plan:[["","Lie-in. Breakfast at the villa, then the heated indoor pool, the hammam and the play area."],["13:00","Late lunch at the villa, or a stroll down to Kalkan's old-town lanes."],["15:00","Drive to Kaş, about 35 minutes. Wander the white lanes and the harbour, with tea by the boats."],["17:15","The ancient theatre above the sea, 5 minutes' walk from the harbour, for the sunset (about 17:50)."],["18:30","Dinner in Kaş, then the big grocery shop on the way home."]],
+  tip:"Nothing booked and nothing rushed: today is for getting over the night flight.",
+  places:[M("Kaş Limanı","Kaş harbour"),M("Antiphellos Antik Tiyatro Kaş","Kaş ancient theatre"),M("Kaşım Ev Yemekleri Kaş","Kaşım Ev Yemekleri"),M("Migros Kaş","Migros supermarket, Kaş")],
+  phones:[T("+90 532 430 31 03","Kaşım Ev Yemekleri")],strip:["kas","sunset_terrace","hammam"]},
+ c21:{title:"Saklıkent in full flow",mood:"winter is when the rivers roar",bg:"p21",tags:[["Rivers & waterfalls","pine"]],
+  plan:[["10:00","50 minutes inland to Saklıkent National Park. The boardwalk runs into the mouth of the canyon, with ice-cold water rushing out below."],["12:30","Lunch at Yaka Park: trout pools, little waterfalls and an old water mill."],["","Keen walkers only: Gizlikent waterfall nearby. About 200 steps down; check the water level first."]],
+  tip:"Shoes with grip and warm layers. The deep wade into the canyon is closed in winter.",
+  places:[M("Saklıkent Milli Parkı","Saklıkent"),M("Yakapark Restaurant Seydikemer","Yaka Park"),M("Gizlikent Şelalesi","Gizlikent waterfall")],
+  phones:[T("+90 533 956 02 02","Yaka Park",true)],strip:["sak_pool","sak_gorge","sak_rock"]},
+ d22:{title:"Patara dunes, trout at sunset",mood:"18 km of empty winter sand",bg:"p22",tags:[["Easy day","rest"]],
+  plan:[["10:00","20 minutes to Patara. Run down the giant dunes and walk the empty beach."],["11:30","Optional: the restored Lycian parliament and colonnaded main street next to the dunes, about an hour."],["14:00","Afternoon at the villa: pool, hammam, a home-cooked lunch."],["16:30","Up the hill to Islamlar for fresh trout at sunset (sunset about 17:50)."]],
+  tip:"Call Değirmen before going up: some Islamlar restaurants close in winter.",
+  places:[M("Patara Plajı Gelemiş","Patara beach"),M("Patara Antik Kenti","Ancient Patara"),M("Değirmen Restaurant İslamlar Kalkan","Değirmen, Islamlar")],
+  phones:[T("+90 242 838 62 95","Değirmen trout")],strip:["patara","islamlar","trout"]},
+ e23:{title:"Babadağ and Butterfly Valley",mood:"the whole coast at our feet",bg:"p23",tags:[["Biggest views","must"]],
+  plan:[["09:30","About 1¼ hours to Ölüdeniz. The Babadağ cable car lifts us high above the lagoon; paragliders drift past."],["12:30","Kayaköy: a hillside village of 500 empty stone houses, abandoned since 1923. About 45 minutes."],["14:00","The clifftop road to Faralya, looking straight down into Butterfly Valley."],["16:00","Fish lunch or early dinner at the Fethiye fish market."]],
+  tip:"In winter the cable car usually runs to the 1,200 m station; the top may be closed.",
+  places:[M("Babadağ Teleferik Ölüdeniz","Babadağ cable car"),M("Kayaköy Fethiye","Kayaköy"),M("Kelebekler Vadisi seyir terası Faralya","Faralya viewpoint"),M("Fethiye Balık Pazarı","Fethiye fish market")],
+  phones:[],strip:["oludeniz","kayakoy","bfly"]},
+ f24:{title:"Into the Blue Cave, then a villa afternoon",mood:"the bluest blue you've ever seen",bg:"p20",tags:[["Must do","must"]],
+  plan:[["09:00","Private boat from Kalkan harbour to the Blue Cave. The boat noses in; nobody has to swim."],["10:30","Cruise past Kaputaş beach, back in the harbour by about 11:30."],["12:30","A big home-cooked lunch at the villa, or takeaway trays from Kaşım in Kaş."],["","Afternoon: the pool, the hammam and the sauna."],["17:15","Optional: sunset from the Kalkan viewpoint, 10 minutes up the Bezirgan road (sunset about 17:50)."]],
+  tip:"Calm sea only. If it's rough, swap this day with another (the captain decides on the morning). Ask: “Tekne mağaranın içine girebilir mi? Yüzmek istemiyoruz.”",
+  places:[M("Kalkan Limanı","Boats: Kalkan harbour"),M("36.22932,29.44887","Kaputaş · GPS 36.2293, 29.4489"),M("36.25459,29.44518","Kalkan viewpoint · GPS 36.2546, 29.4452")],
+  phones:[T("+90 552 822 37 83","Boat (Limancepte)",true),T("+90 532 430 31 03","Kaşım Ev Yemekleri")],strip:["bluecave2","kaputas","garden"]},
+ g25:{title:"Friday in Kalkan",mood:"prayers, harbour tea and a farewell dinner",bg:"p25",tags:[["Jumu'ah","pray"],["Easy day","rest"]],
+  plan:[["12:50","Arrive at Kalkan's old-town mosque (Koca Mustafa Camii) above the harbour, or the larger Ulugöl mosque on the main road."],["13:06","Jumu'ah at Dhuhr time; it's usually over by about 13:45."],["15:00","Tea by the boats and the harbour at sunset."],["18:30","Early farewell dinner at the villa. Pack and load the car tonight: we leave at 04:00. Tell Baransel about the early departure and where to leave the keys."]],
+  places:[M("Koca Mustafa Camii Kalkan","Old-town mosque"),M("Ulugöl Camii Kalkan","Ulugöl mosque"),M("Kalkan Limanı","Kalkan harbour")],
+  phones:[],strip:["mosque_night","mosque_day","sunset_terrace"]},
+ h26:{title:"Dawn road to Antalya, up to Cappadocia",mood:"a 4 am start, fairy chimneys by lunchtime",bg:"uchisar",tags:[["Travel day","trav"],["Very early start","trav"]],
+  plan:[["04:00","Leave Villa Elegance (car loaded the night before). Coast road D400 via Kaş, Finike and Kemer, about 3¼ hours."],["06:35","Fajr stop at a fuel station with a prayer room around Kumluca, with tea and simit."],["08:00","Antalya airport: fill up and return the car."],["10:55","Pegasus PC3502 to Kayseri, about 1 hour 10 minutes."],["12:30","Minibus to Uçhisar, about 1¼ hours. Lunch on arrival."],["14:00","Check in at Cappadocia Golden Elite and rest: we've been up since 3."],["17:00","Short walk to an Uçhisar viewpoint for sunset (about 17:27). Early dinner."]],
+  tip:"Inland road (Elmalı, Korkuteli): only if the forecast is clear. It crosses high plateaus that can have snow and black ice before dawn in December, and in the dark you see little of either road. The coast road stays at sea level. Decide the evening before.",
+  places:[M("Antalya Airport","Antalya Airport"),M("Kayseri Erkilet Airport","Kayseri Airport"),M("Cappadocia Golden Elite Emmioğlu Sk 1 Uçhisar","Golden Elite hotel")],
+  phones:[T("+90 531 719 49 06","Golden Elite hotel",true),T("+90 532 542 26 29","Baransel Villas",true)],strip:["uchisar","snowstreet","castle"]},
+ i27:{title:"Rock churches and fairy chimneys",mood:"painted caves, 1,000 years old",bg:"p27",tags:[["History you walk through","pine"]],
+  plan:[["09:30","Göreme Open-Air Museum: a valley of churches cut into the rock, with painted frescoes. About 2 hours. Entry about €20; the Dark Church is €6 extra and worth it."],["12:30","Lunch in Göreme."],["14:00","Paşabağ's fairy chimneys."],["15:30","Pottery workshop in Avanos: everyone can try the wheel."],["19:00","Dinner: testi kebab, cracked open at the table."]],
+  places:[M("Göreme Açık Hava Müzesi","Göreme Open-Air Museum"),M("Paşabağ Vadisi","Paşabağ"),M("Avanos pottery workshop","Avanos pottery")],
+  phones:[],strip:["dark_church","pasabag","avanos"]},
+ j28:{title:"Real snow on Mount Erciyes",mood:"sledges, snowmen and snowball wars",bg:"p28",tags:[["Snow day","snow"]],
+  plan:[["09:00","About 1¼ hours by minibus to the Erciyes ski resort."],["10:30","Sledging and snow play, the gondola for the views; a short ski lesson for the keen."],["13:30","Lunch at the resort, or in Kayseri, home of mantı dumplings."],["17:00","Back in Uçhisar by dark."]],
+  tip:"If snow is poor or the road is closed, swap this day with Tue 29. Proper coats, boots, hats and gloves.",
+  places:[M("Erciyes Kayak Merkezi","Erciyes ski resort")],
+  phones:[],strip:["gondola","snowcones","manti"]},
+ k29:{title:"Balloons, castle and valleys",mood:"a sky full of balloons, for free",bg:"p29",tags:[["Fairy chimneys","pine"]],
+  plan:[["07:30","Sunrise (about 07:58): watch the balloons rise over the valleys."],["10:00","Uçhisar Castle, Cappadocia's highest rock."],["11:30","Devrent “Imagination” Valley: spot the camel rock."],["14:30","Pigeon Valley: an easy path from Uçhisar towards Göreme. Walk as far as you like."],["17:00","Sunset at a valley viewpoint (sunset about 17:27)."]],
+  places:[M("Uçhisar Kalesi","Uçhisar Castle"),M("Devrent Vadisi","Devrent Valley"),M("Güvercinlik Vadisi Uçhisar","Pigeon Valley")],
+  phones:[],strip:["castle","devrent","pigeon"]},
+ l30:{title:"Underground city, river canyon, salt lake",mood:"the long, lovely road to Ankara",bg:"p30",tags:[["Travel day","trav"]],
+  plan:[["08:30","Check out and load the minibus."],["09:00","Kaymaklı underground city: four levels deep, rolling stone doors, warm inside. About an hour. Some low tunnels; the less agile can wait in the café."],["11:45","Selime rock monastery (photo stop), then lunch by the river at Belisırma in the Ihlara Valley."],["16:30","Lake Tuz: a vast white salt lake right by the road. Sunset about 17:30."],["19:30","Hotel near Ankara airport. Early night for Hudhaifah."]],
+  tip:"Call Belisırma ahead: some riverside restaurants close in winter. If the day feels long, skip Belisırma and lunch in Aksaray.",
+  places:[M("Kaymaklı Yeraltı Şehri","Kaymaklı"),M("Selime Katedrali","Selime"),M("Belisırma Güzelyurt Aksaray","Belisırma restaurants"),M("Tuz Gölü Şereflikoçhisar","Lake Tuz")],
+  phones:[],strip:["kaymakli","belisirma","tuz"]},
+ m31:{title:"Ankara, then home",mood:"one last village, one great mosque",bg:"p31",tags:[["Home day","trav"]],
+  plan:[["04:00","Hudhaifah's taxi to the airport for LH9589 at 07:00."],["10:30","Late breakfast; keep a room for the afternoon."],["11:30","Altınköy open-air village museum: old houses, barns with animals, a village bread oven and lunch."],["15:16","Kocatepe Mosque for Asr; Maghrib about 17:33. Dinner nearby."],["20:00","To Esenboğa airport for AJet VF549 at 23:25."]],
+  places:[M("Altınköy Açık Hava Müzesi","Altınköy"),M("Kocatepe Camii Ankara","Kocatepe Mosque"),M("Ankara Esenboğa Airport","Esenboğa Airport")],
+  phones:[],strip:["altinkoy","bk2","cat"]}
+};
+var PLAN_ORDER = ["h18","a19","b20","c21","d22","e23","f24","g25","h26","i27","j28","k29","l30","m31"];
+var EXTRA_PHONES = [
+ T("112","Emergency (police, ambulance, fire)"),
+ T("+90 532 542 26 29","Baransel Villas (Villa Elegance)",true),
+ T("+90 552 822 37 83","Blue Cave boat · Limancepte",true),
+ T("+90 532 430 31 03","Kaşım Ev Yemekleri, Kaş (home cooking)"),
+ T("+90 533 956 02 02","Yaka Park, Saklıkent",true),
+ T("+90 242 838 62 95","Değirmen trout restaurant, Islamlar"),
+ T("+90 533 918 88 60","Elysium Deluxe Suites, Antalya",true),
+ T("+90 533 749 85 71","Şişçi Hilmi kebab house, Antalya")
+];
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function img(k){var u=S.img&&S.img[k];return (typeof u==="string"&&(u.indexOf("img/")===0||u.indexOf("https://")===0))?u:"";}
+function bgStyle(k){var u=img(k);return u?' style="background-image:url(\''+esc(u)+'\')"':"";}
+function mapUrl(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);}
+function waUrl(n){return "https://wa.me/"+n.replace(/[^0-9]/g,"");}
+function dObj(ds){var p=ds.split("-");return new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12));}
+function dayName(ds){return dObj(ds).toLocaleDateString("en-GB",{weekday:"short",timeZone:"UTC"});}
+function dayNum(ds){return +ds.slice(8);}
+function longDate(ds){return dObj(ds).toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});}
+function todayTR(){try{return new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());}catch(e){return new Date().toISOString().slice(0,10);}}
+function planFor(ds){var id=(S.schedule&&S.schedule[ds])||PLAN_ORDER[DATES.indexOf(ds)];return PLANS[id]?{id:id,p:PLANS[id]}:{id:PLAN_ORDER[DATES.indexOf(ds)],p:PLANS[PLAN_ORDER[DATES.indexOf(ds)]]};}
+
+function pillsHTML(places,phones){
+ var h="";
+ (places||[]).forEach(function(m){h+='<a class="pill map" href="'+esc(mapUrl(m.q))+'" target="_blank" rel="noopener">📍 '+esc(m.label)+'</a>';});
+ (phones||[]).forEach(function(t){
+  h+='<button type="button" class="pill tel" data-copy="'+esc(t.num)+'">📞 '+esc(t.label)+': '+esc(t.num)+'</button>';
+  if(t.wa) h+='<a class="pill wa" href="'+esc(waUrl(t.num))+'" target="_blank" rel="noopener">💬 WhatsApp</a>';
+ });
+ return h?'<div class="pills">'+h+'</div>':"";
+}
+
+var CAPTIONS={kalkan_hill:"Kalkan from the hill",ele_house:"Villa Elegance",ele_living:"Room for everyone",bluecave2:"The blue glow",kaputas:"Kaputaş",kas:"Kaş harbour",sak_pool:"Waterfall pools",sak_gorge:"Into the gorge",sak_rock:"Painted rock walls",patara:"Ancient Patara",islamlar:"Islamlar",trout:"Fresh trout",oludeniz:"Ölüdeniz lagoon",kayakoy:"Kayaköy",bfly:"Butterfly Valley",hammam:"The hammam",garden:"Garden and pool",limanagzi:"Limanağzı bay",mosque_night:"Old-town mosque by night",mosque_day:"Kalkan's minaret",sunset_terrace:"Sunset on the terrace",duden2:"Lower Düden Falls",uchisar:"Uçhisar",snowstreet:"Cappadocia in winter",dark_church:"Inside the Dark Church",pasabag:"Paşabağ",avanos:"Avanos pottery",gondola:"Erciyes gondola",snowcones:"Snow on the rocks",manti:"Kayseri mantı",castle:"Uçhisar Castle",devrent:"Imagination Valley",pigeon:"Pigeon Valley",kaymakli:"Kaymaklı underground city",belisirma:"Lunch on the river",tuz:"Lake Tuz",altinkoy:"Altınköy village",bk2:"One last breakfast",cat:"The trip's one cat"};
+
+function dayCard(ds,i){
+ var x=planFor(ds),p=x.p,moved=x.id!==PLAN_ORDER[i];
+ var note=S.dayNotes&&S.dayNotes[ds];
+ var tags=(p.tags||[]).map(function(t){return '<span class="tag '+esc(t[1])+'">'+esc(t[0])+'</span>';}).join("");
+ if(moved) tags='<span class="tag chg">Changed plan</span>'+tags;
+ var plan=p.plan.map(function(r){return '<li><time>'+esc(r[0]||"·")+'</time><span>'+esc(r[1])+'</span></li>';}).join("");
+ var strip=(p.strip||[]).filter(function(k){return img(k);}).map(function(k){return '<figure><img src="'+esc(img(k))+'" alt="'+esc(CAPTIONS[k]||"")+'" loading="lazy"><figcaption>'+esc(CAPTIONS[k]||"")+'</figcaption></figure>';}).join("");
+ return '<article class="day" id="d-'+ds+'" data-date="'+ds+'" aria-label="'+esc(longDate(ds))+'">'+
+  '<div class="dphoto"'+bgStyle(p.bg)+'><div class="cap"><div class="tags">'+tags+'</div><div class="row"><span class="stamp"><b>'+dayNum(ds)+'</b><span>'+esc(dayName(ds))+'</span></span><div><h3>'+esc(p.title)+'</h3><p class="mood">'+esc(p.mood)+'</p></div></div></div></div>'+
+  '<div class="dbody">'+(note?'<p class="daynote">'+esc(note)+'</p>':"")+
+  '<ul class="plan">'+plan+'</ul>'+(p.tip?'<p class="tip">'+esc(p.tip)+'</p>':"")+
+  pillsHTML(p.places,p.phones)+(strip?'<div class="strip">'+strip+'</div>':"")+
+  '<div class="navrow"><button type="button" data-go="'+(i-1)+'"'+(i===0?' hidden':'')+'>← '+(i>0?esc(dayName(DATES[i-1])+" "+dayNum(DATES[i-1])):"")+'</button><button type="button" data-go="'+(i+1)+'"'+(i===DATES.length-1?' hidden':'')+'>'+(i<DATES.length-1?esc(dayName(DATES[i+1])+" "+dayNum(DATES[i+1])):"")+' →</button></div>'+
+  '</div></article>';
+}
+
+function bookingCard(b){
+ var ok=b.status==="confirmed";
+ var h='<article class="bk"><div class="top"><h3>'+esc(b.icon||"")+' '+esc(b.title)+'</h3><span class="st '+(ok?"ok":"wait")+'">'+(ok?"Booked":"To be confirmed")+'</span></div>';
+ if(b.when) h+='<p class="when">'+esc(b.when)+'</p>';
+ if(b.via) h+='<p class="via">Booked via <b>'+esc(b.via)+'</b></p>';
+ if(b.ref) h+='<p class="ref">'+esc(b.ref)+'</p>';
+ if(b.detail) h+='<p>'+esc(b.detail)+'</p>';
+ var places=b.map?[M(b.map,"Map")]:[], phones=b.phone?[T(b.phone,b.phoneLabel||"Call",true)]:[];
+ h+=pillsHTML(places,phones)+'</article>';
+ return h;
+}
+
+function sitesHTML(){
+ var g={};(S.bookings||[]).forEach(function(b){if(b.via){(g[b.via]=g[b.via]||[]).push(b.title);}});
+ var k=Object.keys(g); if(!k.length) return "";
+ return '<p class="lead">Where each booking was made, so you know which app or email to check for changes or cancellations.</p><div class="sites">'+k.map(function(v){return '<div class="site"><b>'+esc(v)+'</b>'+g[v].map(esc).join(' · ')+'</div>';}).join('')+'</div>';
+}
+function phonesHTML(){
+ var seen={},rows=[];
+ (S.bookings||[]).forEach(function(b){if(b.phone&&!seen[b.phone]){seen[b.phone]=1;rows.push(T(b.phone,b.title,true));}});
+ EXTRA_PHONES.forEach(function(t){if(!seen[t.num]){seen[t.num]=1;rows.push(t);}});
+ return rows.map(function(t){return '<div class="ph-row"><div><b>'+esc(t.label)+'</b><span class="num">'+esc(t.num)+'</span></div><div class="ph-act"><button type="button" class="copy" data-copy="'+esc(t.num)+'">Copy</button>'+(t.wa?'<a class="wa2" href="'+esc(waUrl(t.num))+'" target="_blank" rel="noopener">WhatsApp</a>':"")+'</div></div>';}).join("");
+}
+
+
+var PACK_KEY="hud-pack-v1";
+var PACK=[
+ ["🛂","Documents & money",[
+  ["pass","Passports","valid at least 6 months after 31 Dec"],
+  ["visa","Türkiye visas / e-visas","printed and saved on phone"],
+  ["ins","Travel insurance","policy number in WhatsApp"],
+  ["lic","Driving licences for the drivers","plus an International Driving Permit to be safe"],
+  ["card","Credit card for the car-hire deposit","in the driver's name"],
+  ["cash","Some lira or euros in small notes",""],
+  ["conf","Booking confirmations saved offline","screenshots work"]]],
+ ["📱","Phone & gadgets",[
+  ["esim","eSIM bought and installed","switch it on when we land"],
+  ["pbank","Power bank","cabin bag only, never in checked bags"],
+  ["chg","Chargers and cables",""],
+  ["plug","EU plug adapters (2-pin)","a couple to share"],
+  ["apps","Apps: Diyanet, Google Translate, WhatsApp",""],
+  ["offl","Offline Google Maps","Kalkan, Cappadocia and Ankara"],
+  ["hph","Headphones for the drives",""]]],
+ ["🧥","Warm clothes & shoes",[
+  ["therm","Thermals / base layers","for Cappadocia and Ankara"],
+  ["fleece","Fleeces or warm jumpers",""],
+  ["coat","Warm waterproof coat","hood is a bonus"],
+  ["gloves","Waterproof gloves","snow and cold rock"],
+  ["hat","Woolly hats and scarves",""],
+  ["socks","Thick socks","a spare pair in the day bag"],
+  ["shoes","Light hiking shoes","Karrimor, Adidas Terrex or similar, with grip"],
+  ["slides","Sliders or slippers","villa floors and hammam"],
+  ["light","Lighter layers for the coast","14–16°C by day"],
+  ["swim","Modest swimwear","heated indoor pool and hammam"],
+  ["pray","Prayer clothes and a travel prayer mat",""]]],
+ ["🧴","Toiletries",[
+  ["lip","Lip balm","one each, cold wind dries lips fast"],
+  ["moist","Moisturiser and hand cream",""],
+  ["sun","Sunscreen","snow glare in Cappadocia"],
+  ["shades","Sunglasses",""],
+  ["tooth","Toothbrushes and toothpaste",""],
+  ["wipes","Wet wipes and tissues",""],
+  ["sanit","Hand sanitiser",""],
+  ["hair","Hairbrush, hair ties, own shampoo",""],
+  ["liq","Cabin liquids under 100 ml","in a clear bag"]]],
+ ["💊","Medicines & first aid",[
+  ["meds","Regular medicines","in the cabin bag, with enough spare"],
+  ["pain","Paracetamol / ibuprofen","a small supply"],
+  ["motion","Motion-sickness tablets","winding coast and mountain roads"],
+  ["cold","Cold and flu remedies",""],
+  ["plast","Plasters and antiseptic",""],
+  ["therm2","Small thermometer",""]]],
+ ["🧒","On the road",[
+  ["snack","Snacks for the drives",""],
+  ["games","Books, cards and travel games",""],
+    ["sick","Sick bags and a spare top in reach",""],
+  ["bottle","Refillable water bottles",""],
+  ["daybag","A small backpack each",""]]],
+ ["⚖️","Last check before leaving",[
+  ["wcab","Cabin bags weighed","8 kg each"],
+  ["wchk","Checked bags weighed","25 kg each (Hudhaifah 23 kg)"],
+  ["room","Some space left for souvenirs",""],
+  ["keys","House locked, plants and bins sorted",""]]]
+];
+function packLoad(){try{return JSON.parse(localStorage.getItem(PACK_KEY)||"{}")||{};}catch(e){return {};}}
+function packSave(o){try{localStorage.setItem(PACK_KEY,JSON.stringify(o));}catch(e){}}
+function prepHTML(){
+ var t=packLoad(),h='';
+ h+='<section class="sec" id="prep" aria-labelledby="preph"><div class="sec-h"><div><span class="hand">Before we fly</span><h2 id="preph">Packing</h2></div></div>';
+ h+='<p class="lead">Disappears once we land in Antalya. Ticks are saved on your own phone only, so each person keeps their own list.</p>';
+ h+='<div class="bags"><div class="bag"><b>8 kg</b><span>Cabin bag</span><small>each person</small></div><div class="bag"><b>25 kg</b><span>Checked bag</span><small>each person</small></div><div class="bag hz"><b>23 kg</b><span>Hudhaifah</span><small>checked bag</small></div></div>';
+ h+='<div class="packbar"><span id="pkcount"></span><div class="track"><div class="fill" id="pkfill"></div></div></div><div class="packs">';
+ PACK.forEach(function(g,gi){
+  h+='<details class="pk"'+(gi===0?' open':'')+'><summary><span>'+g[0]+'</span>'+esc(g[1])+'<span class="n" data-pkn="'+gi+'"></span></summary><ul>';
+  g[2].forEach(function(it){h+='<li><label class="ck"><input type="checkbox" data-pk="'+it[0]+'"'+(t[it[0]]?' checked':'')+'><span>'+esc(it[1])+(it[2]?'<small>'+esc(it[2])+'</small>':'')+'</span></label></li>';});
+  h+='</ul></details>';
+ });
+ return h+'</div></section>';
+}
+function packCount(){
+ var t=packLoad(),all=0,done=0;
+ PACK.forEach(function(g,gi){var d=0;g[2].forEach(function(it){if(t[it[0]])d++;});all+=g[2].length;done+=d;
+  var n=document.querySelector('[data-pkn="'+gi+'"]');if(n){n.textContent=d+"/"+g[2].length;n.classList.toggle("done",d===g[2].length);}});
+ var c=document.getElementById("pkcount");if(c)c.textContent=done+" of "+all+" packed";
+ var f=document.getElementById("pkfill");if(f)f.style.width=(all?Math.round(done/all*100):0)+"%";
+}
+document.addEventListener("change",function(e){var k=e.target&&e.target.getAttribute&&e.target.getAttribute("data-pk");if(!k)return;var t=packLoad();if(e.target.checked)t[k]=1;else delete t[k];packSave(t);packCount();});
+var TAKEOFF=Date.UTC(2026,11,18,23,50); /* XQ209 leaves Dubai 03:50 Sat 19 Dec (Dubai time) */
+var cdTimer=null;
+function tickCD(){
+ var el=document.getElementById("cd"); if(!el){clearInterval(cdTimer);return;}
+ var ms=TAKEOFF-Date.now(); if(ms<=0){clearInterval(cdTimer);render();return;}
+ var w=document.getElementById("cdw"); if(w){w.classList.toggle("hot",ms<3*864e5);w.classList.toggle("fire",ms<864e5);}
+ var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sec=Math.floor(ms/1e3)%60;
+ function two(n){return (n<10?"0":"")+n;}
+ el.innerHTML='<div><b>'+d+'</b><span>'+(d===1?"day":"days")+'</span></div><div><b>'+two(h)+'</b><span>hours</span></div><div><b>'+two(m)+'</b><span>mins</span></div><div><b>'+two(sec)+'</b><span>secs</span></div>';
+}
+function render(){
+ var today=todayTR(), ti=DATES.indexOf(today), start=new Date(Date.UTC(2026,11,19)), now=dObj(today);
+ var countTxt;
+ if(ti>=0) countTxt="Day "+(ti+1)+" of the trip · "+longDate(today);
+ else if(today<DATES[0]) {var n=Math.round((start-now)/864e5);countTxt=n+" day"+(n===1?"":"s")+" until we land in Antalya";}
+ else countTxt="Welcome home. What a trip!";
+ var nowDs=ti>=0?today:DATES[1], np=planFor(nowDs).p;
+ var a=S.announce||{};
+ var h='', prep=today<"2026-12-19";
+ h+='<header class="hero"'+bgStyle("hero")+'>'+(Date.now()<TAKEOFF?'<div class="cdwrap" id="cdw"><span class="kilim t"></span><span class="kilim b"></span><svg class="fez" viewBox="0 0 34 34" aria-hidden="true"><path d="M8 30 L11 7 Q17 4 23 7 L26 30 Q17 33 8 30Z" fill="#C8102E" stroke="#5E0712" stroke-width="1.2"/><path d="M9.2 25 Q17 27.5 24.8 25" fill="none" stroke="#5E0712" stroke-width="1"/><ellipse cx="17" cy="7" rx="6" ry="1.6" fill="#A10D25"/><g class="tassel"><path d="M20 6 Q26 9 28 17" fill="none" stroke="#111" stroke-width="1.3"/><path d="M26.5 16 L29.5 16 L30.5 23 L25.5 23Z" fill="#111"/></g></svg><p class="cdl">Wheels up in… ✈️</p><div class="cd" id="cd" role="timer" aria-live="off"></div></div>':'')+'<div class="wrap"><span class="kick">Our first-ever family trip</span><h1>Kalkan <em>to</em><br>Cappadocia</h1>'+
+   '<div class="meta"><span class="chip sun">18 – 31 December 2026</span><span class="chip">🌊 Villa Elegance, Kalkan</span><span class="chip">🎈 Uçhisar, Cappadocia</span><span class="chip">🕌 Ankara</span></div>'+(Date.now()<TAKEOFF?'':'<p class="count">'+esc(countTxt)+'</p>')+'</div></header>';
+ if(a.text) h+='<div class="wrap announce"><div class="in" role="status"><b>Latest news</b><p>'+esc(a.text)+'</p>'+(a.at?'<small>Updated '+esc(a.at)+'</small>':"")+'</div></div>';
+ h+='<div class="wrap"><nav class="shortcuts" aria-label="Shortcuts">'+(prep?'<a class="sc" href="#prep"><span>🧳</span>Packing</a>':'')+'<a class="sc" href="#days"><span>📅</span>Days</a><a class="sc" href="#bookings"><span>🧾</span>Bookings</a><a class="sc" href="#phones"><span>📞</span>Phones</a><a class="sc" href="#flights"><span>✈️</span>Flights</a><a class="sc" href="#villa"><span>🏡</span>Villa</a><a class="sc" href="#info"><span>🕌</span>Prayer & weather</a></nav>';
+ if(prep) h+=prepHTML();
+ h+='<section class="sec" aria-labelledby="nowh" style="padding-top:18px"><div class="now"><div class="ph"'+bgStyle(np.bg)+'></div><div class="bd"><small>'+(ti>=0?"Today":"First full day")+' · '+esc(longDate(nowDs))+'</small><h3 id="nowh">'+esc(np.title)+'</h3><p class="tip">'+esc(np.plan[0][0]?np.plan[0][0]+" · ":"")+esc(np.plan[0][1])+'</p><button type="button" class="swapbtn" data-jump="'+nowDs+'">Open the day →</button></div></div></section>';
+ h+='<section class="sec" id="days" aria-labelledby="daysh"><div class="sec-h"><div><span class="hand">Swipe through the days</span><h2 id="daysh">Day by day</h2></div></div><div class="datebar" role="tablist">';
+ DATES.forEach(function(ds,i){h+='<button type="button" class="dt'+(ds>=CAP_FROM?" cap":"")+(ds===today?" today":"")+'" data-go="'+i+'" role="tab"><b>'+dayNum(ds)+'</b><span>'+esc(dayName(ds))+'</span></button>';});
+ h+='</div><div class="days" id="daysc">'+DATES.map(dayCard).join("")+'</div></section>';
+ h+='<section class="sec" id="bookings" aria-labelledby="bkh"><div class="sec-h"><div><span class="hand">Everything we\'ve booked</span><h2 id="bkh">Bookings</h2></div></div>'+sitesHTML()+'<div class="bks">'+(S.bookings||[]).map(bookingCard).join("")+'</div></section>';
+ h+='<section class="sec" id="phones" aria-labelledby="phh"><div class="sec-h"><div><span class="hand">Tap to copy</span><h2 id="phh">Phones</h2></div></div><p class="lead">Calls from Türkiye: dial the number as shown. WhatsApp works for most hosts and drivers.</p><div class="phones">'+phonesHTML()+'</div></section>';
+ h+='<section class="sec" id="flights" aria-labelledby="flh"><div class="sec-h"><div><span class="hand">Up, up and away</span><h2 id="flh">Flights</h2></div></div><div class="fls">'+
+  '<div class="fl h"><span class="d">Fri 18</span><b>Hudhaifah · LH953 + LH9594</b><span>Birmingham 08:25 → Frankfurt 11:00 → Antalya 19:15 (T2)</span></div>'+
+  '<div class="fl"><span class="d">Sat 19</span><b>Family · SunExpress XQ209</b><span>Dubai 03:50 → Antalya 07:45</span></div>'+
+  '<div class="fl"><span class="d">Sat 26</span><b>Antalya → Kayseri · Pegasus PC3502</b><span>Antalya 10:55 → Kayseri (about 1 hour 10 minutes)</span></div>'+
+  '<div class="fl h"><span class="d">Thu 31</span><b>Hudhaifah · LH9589 + LH9432</b><span>Ankara 07:00 → Frankfurt 08:50 → Birmingham 17:05</span></div>'+
+  '<div class="fl"><span class="d">Thu 31</span><b>Family · AJet VF549</b><span>Ankara Esenboğa 23:25 → Dubai</span></div></div></section>';
+ h+='<section class="sec" id="villa" aria-labelledby="vh"><div class="sec-h"><div><span class="hand">Home for 7 nights</span><h2 id="vh">Villa Elegance, Kalkan</h2></div></div>'+
+  '<p class="lead">On the Kızıltaş hillside, about 1 km above Kalkan town, with views across the bay. Check-in 15:00, check-out 10:00.</p>'+
+  '<div class="gal">'+["ele_pool","ele_living","ele_twin","ele_dining","ele_night"].filter(img).map(function(k){return '<img src="'+esc(img(k))+'" alt="Villa Elegance" loading="lazy">';}).join("")+'</div>'+
+  '<div class="facts"><span class="fact">♨️ Heated indoor pool (ask 3 days ahead)</span><span class="fact">🧖 Hammam & sauna</span><span class="fact">🛝 Play area & swings</span></div>'+
+  pillsHTML([M("Villa Elegance Kalkan Baransel Villas","Villa location")],[T("+90 532 542 26 29","Baransel Villas",true)])+'</section>';
+ h+='<section class="sec" id="info" aria-labelledby="ih"><div class="sec-h"><div><span class="hand">Good to know</span><h2 id="ih">Prayer, weather & money</h2></div></div><div class="info">'+
+  '<div class="box"><h3>Prayer times (about)</h3><div class="tw"><table><thead><tr><th></th><th>Fajr</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead><tbody>'+
+  '<tr><td><b>Kalkan</b></td><td>6:38</td><td>13:06</td><td>15:34</td><td>17:52</td><td>19:19</td></tr>'+
+  '<tr><td><b>Uçhisar</b></td><td>6:23</td><td>12:48</td><td>15:09</td><td>17:27</td><td>18:57</td></tr>'+
+  '<tr><td><b>Ankara</b></td><td>6:33</td><td>12:57</td><td>15:16</td><td>17:33</td><td>19:05</td></tr></tbody></table></div>'+
+  '<p class="tip">Jumu\'ah is at Dhuhr time in Türkiye. Check exact times daily in the Diyanet app.</p></div>'+
+  '<div class="box"><h3>December weather</h3><dl><dt>Coast</dt><dd>14–16°C by day, 5–9°C at night, sea 18–19°C</dd><dt>Cappadocia</dt><dd>about 5°C by day, −2°C at night, snow possible</dd><dt>Erciyes</dt><dd>below freezing, proper snow</dd><dt>Ankara</dt><dd>cold, around 0–5°C</dd><dt>Daylight</dt><dd>roughly 8:00 to 17:30–17:50</dd></dl><p class="tip">Pack layers and a waterproof for the coast, and proper coats, boots, hats and gloves for Cappadocia.</p></div>'+
+  '<div class="box"><h3>Money (rates on 30 Oct 2026)</h3><dl><dt>AED 1</dt><dd>≈ ₺13.60</dd><dt>€1</dt><dd>≈ ₺55.9 · AED 4.11</dd><dt>£1</dt><dd>≈ ₺67.1</dd><dt>₺100</dt><dd>≈ AED 7.35</dd></dl><p class="tip">Carry some lira in small notes for taxis, tips and couriers.</p></div>'+
+  '<div class="box"><h3>Useful Turkish</h3><dl><dt>Merhaba</dt><dd>Hello</dd><dt>Teşekkürler</dt><dd>Thank you</dd><dt>Toplam ne kadar?</dt><dd>How much in total?</dd><dt>Helal mi?</dt><dd>Is it halal?</dd><dt>Cami nerede?</dt><dd>Where is the mosque?</dd></dl></div>'+
+  '<div class="box"><h3>Food</h3><div class="foodpics">'+["bk1","bk2","manti"].filter(img).map(function(k){return '<img src="'+esc(img(k))+'" alt="'+esc(CAPTIONS[k]||"Turkish food")+'" loading="lazy">';}).join("")+'</div><p class="tip">Meat is halal by default. Try village breakfasts, lentil soup, trout, gözleme, mantı and testi kebab.</p>'+
+  (img("cat")?'<div class="catbox"><img src="'+esc(img("cat"))+'" alt="A chubby sleepy cat"><p class="tip">Harbour cats are shy and keep their distance, so the cat-wary can relax.</p></div>':"")+'</div>'+
+  '</div></section></div>';
+ h+='<footer>See you in Türkiye! ☀️<small>'+(S.updated?"Last updated "+esc(S.updated):"")+'</small></footer>';
+ h+='<nav class="bnav" aria-label="Sections"><a href="#days"><span>📅</span>Days</a><a href="#bookings"><span>🧾</span>Bookings</a><a href="#phones"><span>📞</span>Phones</a><a href="#flights"><span>✈️</span>Flights</a><a href="#info"><span>🕌</span>Info</a></nav>';
+ document.getElementById("app").innerHTML=h;
+ var startI=ti>=0?ti:(today<DATES[0]?1:DATES.length-1);
+ setActive(startI,true);
+ if(prep) packCount();
+ clearInterval(cdTimer); if(document.getElementById("cd")){tickCD();cdTimer=setInterval(tickCD,1000);}
+}
+
+function setActive(i,instant){
+ i=Math.max(0,Math.min(DATES.length-1,i));
+ var c=document.getElementById("daysc"); if(!c) return;
+ var card=c.children[i]; if(!card) return;
+ if(instant){c.style.scrollBehavior="auto";c.scrollLeft=card.offsetLeft-c.offsetLeft;c.style.scrollBehavior="";}
+ else c.scrollTo({left:card.offsetLeft-c.offsetLeft});
+ markTab(i);
+}
+function markTab(i){
+ var tabs=document.querySelectorAll(".dt");
+ tabs.forEach(function(t,j){t.classList.toggle("on",j===i);t.setAttribute("aria-selected",j===i?"true":"false");});
+ var t=tabs[i]; if(t&&t.parentNode){var bar=t.parentNode;bar.scrollLeft=t.offsetLeft-bar.offsetLeft-bar.clientWidth/2+t.clientWidth/2;}
+}
+
+document.addEventListener("click",function(e){
+ var g=e.target.closest("[data-go]");
+ if(g){setActive(+g.getAttribute("data-go"));if(g.closest(".day")){var d=document.getElementById("days");if(d)d.scrollIntoView({block:"start"});}return;}
+ var j=e.target.closest("[data-jump]");
+ if(j){setActive(DATES.indexOf(j.getAttribute("data-jump")));document.getElementById("days").scrollIntoView({block:"start"});return;}
+ var c=e.target.closest("[data-copy]");
+ if(c){var v=c.getAttribute("data-copy"),old=c.textContent;
+  var done=function(){c.textContent="Copied ✓";setTimeout(function(){c.textContent=old;},1400);};
+  try{navigator.clipboard.writeText(v).then(done,function(){selectText(c);});}catch(err){selectText(c);}
+ }
+});
+function selectText(el){try{var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}catch(e){}}
+var scrollT;
+document.addEventListener("scroll",function(e){
+ if(!e.target||e.target.id!=="daysc") return;
+ clearTimeout(scrollT);
+ scrollT=setTimeout(function(){var c=e.target;var i=Math.round(c.scrollLeft/(c.clientWidth+16));markTab(i);},80);
+},true);
+
+/* ---------- Owner editing ---------- */
+var SKEL_A='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+function buildDoc(state){
+ var css=document.getElementById("css").textContent, js=document.getElementById("appjs").textContent;
+ var json=JSON.stringify(state).replace(/</g,"\\u003c");
+ return SKEL_A+'<title>Türkiye Family Trip</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&family=Caveat:wght@600;700&display=swap">\n<style id="css">'+css+'</style>\n<div id="app"></div>\n<script type="application/json" id="state">'+json+'<\/script>\n<script id="appjs">'+js+'<\/script></body></html>';
+}
+var ART=null, readOnly=false;
+function openEditor(){
+ var draft=JSON.parse(JSON.stringify(S));
+ draft.schedule=draft.schedule||{}; draft.dayNotes=draft.dayNotes||{}; draft.announce=draft.announce||{text:""};
+ DATES.forEach(function(ds,i){if(!draft.schedule[ds])draft.schedule[ds]=PLAN_ORDER[i];});
+ var sh=document.createElement("div"); sh.className="sheet"; sh.setAttribute("role","dialog"); sh.setAttribute("aria-label","Edit the trip");
+ var h='<div class="pane"><h2>Edit the trip</h2><p class="tip">Only you see this. Saving publishes the new version for everyone with the link.</p>'+
+  '<label for="e-ann">Latest news banner (leave empty to hide)<textarea id="e-ann"></textarea></label><h3>Days</h3>';
+ DATES.forEach(function(ds,i){
+  h+='<div class="erow"><b>'+esc(longDate(ds))+'</b><div class="g2"><label for="e-p-'+i+'">Plan for this day<select id="e-p-'+i+'" data-date="'+ds+'">'+PLAN_ORDER.map(function(pid,k){return '<option value="'+pid+'">'+esc(PLANS[pid].title)+' (orig. '+dayNum(DATES[k])+')</option>';}).join("")+'</select></label>'+
+   '<label for="e-n-'+i+'">Note for the day<textarea id="e-n-'+i+'"></textarea></label></div>'+(i<DATES.length-1?'<button type="button" class="swapbtn" data-swap="'+i+'">⇄ Swap with '+esc(dayName(DATES[i+1])+" "+dayNum(DATES[i+1]))+'</button>':"")+'</div>';
+ });
+ h+='<h3>Bookings</h3>';
+ (draft.bookings||[]).forEach(function(b,i){
+  h+='<div class="erow"><b>'+esc(b.title)+'</b><div class="g2"><label for="e-bs-'+i+'">Status<select id="e-bs-'+i+'"><option value="confirmed">Booked</option><option value="awaiting">To be confirmed</option></select></label>'+
+   '<label for="e-bw-'+i+'">When<input id="e-bw-'+i+'"></label><label for="e-br-'+i+'">Reference / name<input id="e-br-'+i+'"></label><label for="e-bp-'+i+'">Phone (with +90…)<input id="e-bp-'+i+'" inputmode="tel"></label><label for="e-bv-'+i+'">Booked via<input id="e-bv-'+i+'"></label></div>'+
+   '<label for="e-bd-'+i+'">Details<textarea id="e-bd-'+i+'"></textarea></label></div>';
+ });
+ h+='<div class="ebar"><span class="emsg" id="e-msg" role="status"></span><button type="button" class="cancel" id="e-cancel">Cancel</button><button type="button" class="save" id="e-save">Save & publish</button></div></div>';
+ sh.innerHTML=h; document.body.appendChild(sh);
+ sh.querySelector("#e-ann").value=draft.announce.text||"";
+ function fillDays(){DATES.forEach(function(ds,i){sh.querySelector("#e-p-"+i).value=draft.schedule[ds];});}
+ fillDays();
+ DATES.forEach(function(ds,i){sh.querySelector("#e-n-"+i).value=draft.dayNotes[ds]||"";});
+ (draft.bookings||[]).forEach(function(b,i){sh.querySelector("#e-bs-"+i).value=b.status==="confirmed"?"confirmed":"awaiting";sh.querySelector("#e-bw-"+i).value=b.when||"";sh.querySelector("#e-br-"+i).value=b.ref||"";sh.querySelector("#e-bp-"+i).value=b.phone||"";sh.querySelector("#e-bd-"+i).value=b.detail||"";sh.querySelector("#e-bv-"+i).value=b.via||"";});
+ sh.addEventListener("change",function(e){
+  var sel=e.target.closest("select[data-date]"); if(!sel) return;
+  var ds=sel.getAttribute("data-date"), nv=sel.value, old=draft.schedule[ds];
+  DATES.forEach(function(o){if(o!==ds&&draft.schedule[o]===nv)draft.schedule[o]=old;});
+  draft.schedule[ds]=nv; fillDays();
+ });
+ sh.addEventListener("click",function(e){
+  var s=e.target.closest("[data-swap]");
+  if(s){var i=+s.getAttribute("data-swap"),a=DATES[i],b=DATES[i+1],t=draft.schedule[a];draft.schedule[a]=draft.schedule[b];draft.schedule[b]=t;fillDays();s.textContent="Swapped ✓";}
+  if(e.target.id==="e-cancel"||e.target===sh) sh.remove();
+  if(e.target.id==="e-save") save();
+ });
+ function save(){
+  var msg=sh.querySelector("#e-msg");
+  draft.announce={text:sh.querySelector("#e-ann").value.trim(),at:new Date().toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:TZ})};
+  DATES.forEach(function(ds,i){var v=sh.querySelector("#e-n-"+i).value.trim();if(v)draft.dayNotes[ds]=v;else delete draft.dayNotes[ds];});
+  DATES.forEach(function(ds,i){if(draft.schedule[ds]===PLAN_ORDER[i])delete draft.schedule[ds];});
+  (draft.bookings||[]).forEach(function(b,i){b.status=sh.querySelector("#e-bs-"+i).value;b.when=sh.querySelector("#e-bw-"+i).value.trim();b.ref=sh.querySelector("#e-br-"+i).value.trim();b.phone=sh.querySelector("#e-bp-"+i).value.trim();b.detail=sh.querySelector("#e-bd-"+i).value.trim();b.via=sh.querySelector("#e-bv-"+i).value.trim();});
+  draft.updated=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:TZ});
+  if(!ART){msg.textContent="Saving isn't available in this view.";return;}
+  msg.textContent="Publishing…"; sh.querySelector("#e-save").disabled=true;
+  ART.publish(buildDoc(draft)).then(function(){msg.textContent="Published ✓";},function(err){
+   var c=err&&err.code;
+   if(c==="conflict") msg.textContent="A newer version was just published; reloading it.";
+   else if(c==="not_writer"||c==="not_granted"||c==="consent_required"||c==="capability_disabled"){msg.textContent="This view is read-only.";}
+   else if(c==="rate_limited") msg.textContent="Too many saves in a row; wait a minute and try again.";
+   else {msg.textContent="Couldn't publish just now. Try again in a moment.";sh.querySelector("#e-save").disabled=false;}
+  });
+ }
+}
+render();
+})();
+</script>
