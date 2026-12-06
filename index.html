@@ -293,6 +293,36 @@ footer small{display:block;font-family:var(--body);font-size:.78rem;color:var(--
 .more img{display:block;width:100%;max-width:260px;border-radius:10px;margin:4px 0 6px}
 .more small{color:var(--soft)}
 .wear p{margin:8px 0 0}
+
+/* flights: tap-to-open cards with a timeline */
+details.fl{display:block;padding:0;overflow:hidden}
+details.fl summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:2px 14px;padding:12px 16px;align-items:center}
+details.fl summary::-webkit-details-marker{display:none}
+details.fl summary .d{grid-row:span 2}
+details.fl summary b{grid-column:2}
+details.fl summary .sm{grid-column:2;color:var(--soft);font-size:.9rem}
+details.fl .chev{grid-column:3;grid-row:1/span 2;font-style:normal;color:var(--soft);transition:transform .2s}
+details.fl[open] .chev{transform:rotate(180deg)}
+.flb{padding:4px 16px 16px;display:grid;gap:10px;border-top:1px dashed var(--line)}
+.leg{background:var(--sea-2);border-radius:12px;padding:10px 12px;display:grid;gap:8px}
+.leg .lh{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.leg .lh b{font-family:var(--display);font-size:1.05rem}
+.leg .lh span{color:var(--soft);font-size:.85rem}
+.lr{display:grid;grid-template-columns:1fr minmax(70px,1.2fr) 1fr;align-items:center;gap:6px}
+.pt{display:grid;gap:0}
+.pt.r{text-align:right}
+.pt time{font-family:var(--display);font-weight:800;font-size:1.35rem;font-variant-numeric:tabular-nums;line-height:1.1}
+.pt b{font-weight:800;letter-spacing:.06em;color:var(--sea)}
+.pt span{font-size:.78rem;color:var(--soft);line-height:1.25}
+.path{position:relative;display:grid;justify-items:center;gap:2px}
+.path .ln{position:absolute;top:10px;left:0;right:0;border-top:2px dotted var(--sea)}
+.path .pl{position:relative;background:var(--sea-2);padding:0 4px;color:var(--sea);font-size:1.1rem;line-height:20px}
+.path small{font-size:.72rem;color:var(--soft);text-align:center;line-height:1.2}
+.lay{display:grid;gap:2px;border-left:3px solid var(--sun);background:var(--sun-2);border-radius:8px;padding:8px 10px;margin-left:10px}
+.lay span{font-size:.88rem;color:var(--ink)}
+.ffacts{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.92rem}
+.ffacts li{display:grid;grid-template-columns:24px 1fr;gap:6px;align-items:start}
+.ffacts li div{color:var(--ink)}.ffacts .fi{color:inherit;font-size:1rem}
 </style>
 <div id="app"></div>
 <script type="application/json" id="state">{"v": 1, "announce": {"text": "🇦🇪🎆 Happy Eid Al Etihad! Two days of celebrations, and perfect timing for the National Day sales. Even if you're not buying yet, make your list today: waterproof gloves, light hiking boots, thermals, a warm hat. Tap the photo at the top for more fireworks! 🛍️", "at": "2 Dec"}, "updated": "2 December 2026", "img": {"altinkoy": "img/altinkoy.jpg", "avanos": "img/avanos.jpg", "belisirma": "img/belisirma.jpg", "bfly": "img/bfly.jpg", "bk1": "img/bk1.jpg", "bk2": "img/bk2.jpg", "bluecave2": "img/bluecave2.jpg", "castle": "img/castle.jpg", "cat": "img/cat.jpg", "dark_church": "img/dark_church.jpg", "devrent": "img/devrent.jpg", "duden2": "img/duden2.jpg", "ele_dining": "img/ele_dining.jpg", "ele_house": "img/ele_house.jpg", "ele_living": "img/ele_living.jpg", "ele_night": "img/ele_night.jpg", "ele_pool": "img/ele_pool.jpg", "ele_twin": "img/ele_twin.jpg", "garden": "img/garden.jpg", "gondola": "img/gondola.jpg", "hammam": "img/hammam.jpg", "hero": "img/hero.jpg", "islamlar": "img/islamlar.jpg", "kalkan_hill": "img/kalkan_hill.jpg", "kaputas": "img/kaputas.jpg", "kas": "img/kas.jpg", "kayakoy": "img/kayakoy.jpg", "kaymakli": "img/kaymakli.jpg", "limanagzi": "img/limanagzi.jpg", "manti": "img/manti.jpg", "mosque_day": "img/mosque_day.jpg", "mosque_night": "img/mosque_night.jpg", "oludeniz": "img/oludeniz.jpg", "p19": "img/p19.jpg", "p20": "img/p20.jpg", "p21": "img/p21.jpg", "p22": "img/p22.jpg", "p23": "img/p23.jpg", "p24": "img/p24.jpg", "p25": "img/p25.jpg", "p26": "img/p26.jpg", "p27": "img/p27.jpg", "p28": "img/p28.jpg", "p29": "img/p29.jpg", "p30": "img/p30.jpg", "p31": "img/p31.jpg", "pasabag": "img/pasabag.jpg", "patara": "img/patara.jpg", "pigeon": "img/pigeon.jpg", "sak_gorge": "img/sak_gorge.jpg", "sak_pool": "img/sak_pool.jpg", "sak_rock": "img/sak_rock.jpg", "snowcones": "img/snowcones.jpg", "snowstreet": "img/snowstreet.jpg", "sunset_terrace": "img/sunset_terrace.jpg", "trout": "img/trout.jpg", "tuz": "img/tuz.jpg", "uchisar": "img/uchisar.jpg", "pickup95": "img/pickup95.jpg"}, "schedule": {}, "dayNotes": {}, "bookings": [{"id": "fl-out", "icon": "✈️", "title": "SunExpress XQ209 · Dubai → Antalya", "when": "Sat 19 Dec · 03:50 → 07:45", "status": "confirmed", "ref": "", "phone": "", "detail": "After collecting the car, pick Hudhaifah up from his hotel.", "map": "", "via": "Gotogate"}, {"id": "fl-home", "icon": "✈️", "title": "AJet VF549 · Ankara → Dubai", "when": "Thu 31 Dec · 23:25", "status": "confirmed", "ref": "", "phone": "", "detail": "From Ankara Esenboğa (ESB). Be at the airport by about 20:30.", "map": "Ankara Esenboğa Airport", "via": "Trip.com"}, {"id": "hud-fl", "icon": "✈️", "title": "Hudhaifah · Lufthansa", "when": "Out Fri 18 Dec · home Thu 31 Dec", "status": "confirmed", "ref": "", "phone": "", "detail": "Out: LH953 Birmingham 08:25 → Frankfurt 11:00, LH9594 (SunExpress) Frankfurt 13:45 → Antalya 19:15, Terminal 2. Home: LH9589 (SunExpress) Ankara 07:00 → Frankfurt 08:50, LH9432 Frankfurt 16:25 → Birmingham 17:05. One ticket: bags go straight through.", "map": "", "via": "Gotogate"}, {"id": "hud-hotel", "icon": "🏨", "title": "Elysium Deluxe Suites, Antalya", "when": "Hudhaifah · Fri 18 → Sat 19 Dec", "status": "confirmed", "ref": "", "phone": "+90 533 918 88 60", "detail": "Göksu, Kepez, about 12 minutes from the airport. Breakfast from 07:00 and Wi-Fi included. Non-refundable. Check the exact address pin with the hotel.", "map": "Elysium Deluxe Suites Göksu Kepez Antalya", "via": "Agoda"}, {"id": "hud-pickup", "icon": "🚖", "title": "Airport pickup for Hudhaifah", "when": "Fri 18 Dec · 19:45, Antalya T2 counter 95", "status": "confirmed", "ref": "", "phone": "", "detail": "Go to counter 95 (turn right out of arrivals). Free waiting 60 minutes; free cancellation until 13:45 on 18 Dec. Directions are in the Fri 18 day card.", "map": "Antalya Airport Terminal 2", "via": "Trip.com"}, {"id": "villa", "icon": "🏡", "title": "Villa Elegance, Kalkan", "when": "Sat 19 → Sat 26 Dec · in 15:00, out 10:00", "status": "confirmed", "ref": "Baransel Villas", "phone": "+90 532 542 26 29", "detail": "Kızıltaş, about 1 km above Kalkan town. Ask Baransel to heat the indoor pool 3 days before arrival.", "map": "Villa Elegance Kalkan Baransel Villas", "via": "Baransel Villas (direct)"}, {"id": "cars", "icon": "🚗", "title": "Hire car", "when": "Sat 19 → Sat 26 Dec · Antalya airport", "status": "awaiting", "ref": "", "phone": "", "detail": "Return it at Antalya airport on the 26th.", "map": ""}, {"id": "boat", "icon": "⛵", "title": "Blue Cave boat", "when": "Thu 24 Dec · 09:00, Kalkan harbour", "status": "awaiting", "ref": "Limancepte", "phone": "+90 552 822 37 83", "detail": "Small private boat; book a day ahead, calm sea only.", "map": "Kalkan Limanı"}, {"id": "to-cap", "icon": "✈️", "title": "Pegasus PC3502 Antalya → Kayseri", "when": "Sat 26 Dec · 10:55", "status": "awaiting", "ref": "", "phone": "", "detail": "Leave the villa at 04:00 and return the car at Antalya airport by about 08:00. Then the minibus from Kayseri to Uçhisar (about 1¼ hours).", "map": "Antalya Airport"}, {"id": "cap-hotel", "icon": "🎈", "title": "Cappadocia Golden Elite, Uçhisar", "when": "Sat 26 → Wed 30 Dec · in after 14:00, out 11:00–11:30", "status": "confirmed", "ref": "", "phone": "+90 531 719 49 06", "detail": "Yukarı Mah., Emmioğlu Sk. No: 1, Uçhisar, Nevşehir. Free cancellation before 19 Dec. Ask for low-floor rooms, an early tea on balloon mornings, and whether they can arrange the Kayseri airport pickup.", "map": "Cappadocia Golden Elite Emmioğlu Sk 1 Uçhisar", "via": "Trip.com"}, {"id": "cap-van", "icon": "🚐", "title": "Cappadocia minibus with driver", "when": "Sat 26 → Wed 30 Dec", "status": "awaiting", "ref": "", "phone": "", "detail": "Kayseri pickup, the Erciyes day and the drive to Ankara on the 30th. Room for everyone and the luggage.", "map": ""}, {"id": "ank-hotel", "icon": "🏨", "title": "Hotel near Ankara airport", "when": "Wed 30 → Thu 31 Dec", "status": "awaiting", "ref": "", "phone": "", "detail": "Keep a room until 20:00 on the 31st. Hudhaifah's taxi at 04:00.", "map": ""}]}</script>
@@ -612,6 +642,39 @@ function moreHTML(m){
  var u=m.img?img(m.img):"";
  return '<details class="more"><summary>'+esc(m.title)+' <u>Tap to open</u></summary><ol>'+m.steps.map(function(t){return '<li>'+esc(t)+'</li>';}).join("")+'</ol>'+(u?'<img src="'+esc(u)+'" alt="Counter 95 at Antalya Terminal 2 arrivals: red TOUR 242 sign, with a map from the main exit, turning right to the meeting point" loading="lazy">':"")+(m.note?'<small>'+esc(m.note)+'</small>':"")+'</details>';
 }
+var FLIGHTS=[
+ {d:"Fri 18",who:"Hudhaifah",h:true,title:"Birmingham → Antalya",sum:"LH953 + LH9594 · 08:25 → 19:15",
+  legs:[{no:"LH953",air:"Lufthansa",from:["BHX","Birmingham",""],dep:"08:25",to:["FRA","Frankfurt","Terminal 1"],arr:"11:00",dur:"1 h 35 min"},
+        {no:"LH9594",air:"Operated by SunExpress",from:["FRA","Frankfurt",""],dep:"13:45",to:["AYT","Antalya","Terminal 2"],arr:"19:15",dur:"3 h 30 min"}],
+  lay:["2 h 45 min in Frankfurt","Follow the Transfer signs. Stay airside: security only, no passport control, no bag collection."],
+  facts:[["🎫","Lufthansa booking","8K3•••"],["🧾","Booked via","Gotogate"],["🧳","Bag","23 kg, checked through to Antalya"],["🚖","Then","Driver at counter 95 (Fri 18 day card)"]]},
+ {d:"Sat 19",who:"Family",title:"Dubai → Antalya",sum:"SunExpress XQ209 · 03:50 → 07:45",
+  legs:[{no:"XQ209",air:"SunExpress",from:["DXB","Dubai",""],dep:"03:50",to:["AYT","Antalya",""],arr:"07:45",dur:"about 4 h 55 min (Türkiye is 1 hour behind)"}],
+  facts:[["🧾","Booked via","Gotogate"],["🧳","Bags","8 kg cabin + 25 kg checked each"],["🚗","Then","Collect the hire car, pick up Hudhaifah"]]},
+ {d:"Sat 26",who:"Everyone",title:"Antalya → Kayseri",sum:"Pegasus PC3502 · 10:55",
+  legs:[{no:"PC3502",air:"Pegasus",from:["AYT","Antalya",""],dep:"10:55",to:["ASR","Kayseri",""],arr:"~12:05",dur:"about 1 h 10 min"}],
+  facts:[["⏰","Leave the villa","04:00, return the car by about 08:00"],["⚠️","Check","Arrival time and bag allowance on the ticket"],["🚐","Then","Minibus to Uçhisar, about 1¼ h"]]},
+ {d:"Thu 31",who:"Hudhaifah",h:true,title:"Ankara → Birmingham",sum:"LH9589 + LH9432 · 07:00 → 17:05",
+  legs:[{no:"LH9589",air:"Operated by SunExpress",from:["ESB","Ankara",""],dep:"07:00",to:["FRA","Frankfurt",""],arr:"08:50",dur:"2 h 50 min"},
+        {no:"LH9432",air:"Lufthansa",from:["FRA","Frankfurt",""],dep:"16:25",to:["BHX","Birmingham",""],arr:"17:05",dur:"1 h 40 min"}],
+  lay:["7 h 35 min in Frankfurt","Stay airside; your bag goes straight through to Birmingham. Plenty of time for food and a rest."],
+  facts:[["🎫","Lufthansa booking","8K3•••"],["🧾","Booked via","Gotogate"],["🚕","Taxi","04:00 from the hotel; check in at the SunExpress desk"],["🧳","Bag","23 kg, checked through to Birmingham"]]},
+ {d:"Thu 31",who:"Family",title:"Ankara → Dubai",sum:"AJet VF549 · 23:25",
+  legs:[{no:"VF549",air:"AJet",from:["ESB","Ankara","Esenboğa"],dep:"23:25",to:["DXB","Dubai",""],arr:"next morning",dur:""}],
+  facts:[["🧾","Booked via","Trip.com"],["⚠️","Check","Arrival time and terminal on the ticket"],["🏁","","Home, الحمد لله"]]}
+];
+function flightHTML(f){
+ var h='<details class="fl'+(f.h?' h':'')+'"><summary><span class="d">'+esc(f.d)+'</span><b>'+esc(f.who)+' · '+esc(f.title)+'</b><span class="sm">'+esc(f.sum)+'</span><i class="chev" aria-hidden="true">▾</i></summary><div class="flb">';
+ f.legs.forEach(function(l,k){
+  if(k>0&&f.lay) h+='<div class="lay"><b>⏱ '+esc(f.lay[0])+'</b><span>'+esc(f.lay[1])+'</span></div>';
+  h+='<div class="leg"><div class="lh"><b>'+esc(l.no)+'</b><span>'+esc(l.air)+'</span></div><div class="lr">'+
+   '<div class="pt"><time>'+esc(l.dep)+'</time><b>'+esc(l.from[0])+'</b><span>'+esc(l.from[1])+(l.from[2]?' · '+esc(l.from[2]):'')+'</span></div>'+
+   '<div class="path"><span class="ln"></span><span class="pl">✈</span><small>'+esc(l.dur)+'</small></div>'+
+   '<div class="pt r"><time>'+esc(l.arr)+'</time><b>'+esc(l.to[0])+'</b><span>'+esc(l.to[1])+(l.to[2]?' · '+esc(l.to[2]):'')+'</span></div></div></div>';
+ });
+ h+='<ul class="ffacts">'+f.facts.map(function(x){return '<li><span class="fi">'+x[0]+'</span><div>'+(x[1]?'<b>'+esc(x[1])+':</b> ':'')+rq(esc(x[2]))+'</div></li>';}).join("")+'</ul></div></details>';
+ return h;
+}
 function render(){
  var today=todayTR(), ti=DATES.indexOf(today), start=new Date(Date.UTC(2026,11,19)), now=dObj(today);
  var countTxt;
@@ -633,12 +696,7 @@ function render(){
  h+='</div><div class="days" id="daysc">'+DATES.map(dayCard).join("")+'</div></section>';
  h+='<section class="sec" id="bookings" aria-labelledby="bkh"><div class="sec-h"><div><span class="hand">Everything we\'ve booked</span><h2 id="bkh">Bookings</h2></div></div>'+sitesHTML()+'<div class="bks">'+(S.bookings||[]).map(bookingCard).join("")+'</div></section>';
  h+='<section class="sec" id="phones" aria-labelledby="phh"><div class="sec-h"><div><span class="hand">Tap to copy</span><h2 id="phh">Phones</h2></div></div><p class="lead">Calls from Türkiye: dial the number as shown. WhatsApp works for most hosts and drivers.</p><div class="phones">'+phonesHTML()+'</div></section>';
- h+='<section class="sec" id="flights" aria-labelledby="flh"><div class="sec-h"><div><span class="hand">Up, up and away</span><h2 id="flh">Flights</h2></div></div><div class="fls">'+
-  '<div class="fl h"><span class="d">Fri 18</span><b>Hudhaifah · LH953 + LH9594</b><span>Birmingham 08:25 → Frankfurt 11:00 → Antalya 19:15 (T2)</span></div>'+
-  '<div class="fl"><span class="d">Sat 19</span><b>Family · SunExpress XQ209</b><span>Dubai 03:50 → Antalya 07:45</span></div>'+
-  '<div class="fl"><span class="d">Sat 26</span><b>Antalya → Kayseri · Pegasus PC3502</b><span>Antalya 10:55 → Kayseri (about 1 hour 10 minutes)</span></div>'+
-  '<div class="fl h"><span class="d">Thu 31</span><b>Hudhaifah · LH9589 + LH9432</b><span>Ankara 07:00 → Frankfurt 08:50 → Birmingham 17:05</span></div>'+
-  '<div class="fl"><span class="d">Thu 31</span><b>Family · AJet VF549</b><span>Ankara Esenboğa 23:25 → Dubai</span></div></div></section>';
+ h+='<section class="sec" id="flights" aria-labelledby="flh"><div class="sec-h"><div><span class="hand">Up, up and away · tap a flight</span><h2 id="flh">Flights</h2></div></div><div class="fls">'+FLIGHTS.map(flightHTML).join("")+'</div></section>';
  h+='<section class="sec" id="villa" aria-labelledby="vh"><div class="sec-h"><div><span class="hand">Home for 7 nights</span><h2 id="vh">Villa Elegance, Kalkan</h2></div></div>'+
   '<p class="lead">On the Kızıltaş hillside, about 1 km above Kalkan town, with views across the bay. Check-in 15:00, check-out 10:00.</p>'+
   '<div class="gal">'+["ele_pool","ele_living","ele_twin","ele_dining","ele_night"].filter(img).map(function(k){return '<img src="'+esc(img(k))+'" alt="Villa Elegance" loading="lazy">';}).join("")+'</div>'+
