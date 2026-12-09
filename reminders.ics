@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Family trip//Reminders//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Türkiye trip
+BEGIN:VEVENT
+UID:trip-h-0@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T073000
+DTEND:20261210T074500
+SUMMARY:🇹🇷 Trip: passport check
+DESCRIPTION:Passport valid until mid-May 2027 or later\, with a blank page.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: passport check
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-1@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261212T073000
+DTEND:20261212T074500
+SUMMARY:🇹🇷 Trip: eSIM
+DESCRIPTION:Buy an eSIM (Airalo or similar) and install it. Switch it on when you land in Antalya.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: eSIM
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-2@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261213T073000
+DTEND:20261213T074500
+SUMMARY:🇹🇷 Trip: bank card
+DESCRIPTION:Check your bank card works abroad. Pay in lira\, not pounds.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: bank card
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-3@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261215T073000
+DTEND:20261215T074500
+SUMMARY:🇹🇷 Trip: apps + offline maps
+DESCRIPTION:Download Google Translate (Turkish offline)\, offline Google Maps for Antalya\, and save your booking emails.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: apps + offline maps
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-4@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261216T073000
+DTEND:20261216T074500
+SUMMARY:🇹🇷 Trip: pack
+DESCRIPTION:23 kg checked bag. Power bank in your hand luggage only. Warm layers for Cappadocia.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: pack
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-5@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261217T073000
+DTEND:20261217T074500
+SUMMARY:🇹🇷 Trip: check in online
+DESCRIPTION:Check in online for LH953 when it opens. Set your alarm: flight at 08:25 tomorrow from Birmingham.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: check in online
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-h-6@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261218T073000
+DTEND:20261218T074500
+SUMMARY:🇹🇷 Travel day!
+DESCRIPTION:LH953 08:25 Birmingham → Frankfurt → Antalya 19:15. Driver at counter 95. Don't forget the travel dua 🤲
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Travel day!
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
