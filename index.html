@@ -698,7 +698,7 @@ function celebrate(cfg){
  var reduce=false; try{reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
  // full-screen fireworks
  var c=document.createElement("canvas"); c.className="fwall"; c.setAttribute("aria-hidden","true");
- var x=c.getContext("2d"),P=[],R=[],W,H,dpr=Math.min(window.devicePixelRatio||1,2),until=Date.now()+(reduce?0:20000),last=0,running=false;
+ var x=c.getContext("2d"),P=[],R=[],W,H,dpr=Math.min(window.devicePixelRatio||1,2),until=Date.now()+(reduce?0:6000),last=0,running=false,taps=0;
  var COL=["#FF3B6B","#FFD54A","#30D5C8","#7C5CFF","#00E676","#FF8A00","#FFFFFF","#FF4FD8","#4FC3FF","#E9B949"];
  function rc(){return COL[Math.floor(Math.random()*COL.length)];}
  function size(){W=window.innerWidth;H=window.innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);}
@@ -721,13 +721,14 @@ function celebrate(cfg){
  var m=document.createElement("div"); m.className="celeb"; m.setAttribute("role","dialog"); m.setAttribute("aria-modal","true"); m.setAttribute("aria-labelledby","celebh");
  m.innerHTML='<div class="cbox"><div class="cbig" aria-hidden="true">🎉🤲🎉</div><p class="chamd" lang="ar" dir="rtl">الحمد لله</p><h2 id="celebh">'+esc(cfg.title)+'</h2><p class="cmsg">'+rq(esc(cfg.text))+'</p>'+
   '<div class="cdua"><p class="ar" lang="ar" dir="rtl">'+esc(cfg.ar)+'</p><p class="en"><em>'+esc(cfg.en)+'</em></p><small>'+esc(cfg.src)+'</small></div>'+
-  '<button type="button" class="cok">الحمد لله · Close</button><p class="ctap">Tap anywhere for more fireworks</p></div>';
+  '<button type="button" class="cok">الحمد لله · Close</button><p class="ctap">Tap for a few more fireworks</p></div>';
  m.insertBefore(c,m.firstChild); document.body.appendChild(m);
  function close(){document.body.appendChild(c);m.classList.add("bye");setTimeout(function(){if(m.parentNode)m.parentNode.removeChild(m);},300);document.removeEventListener("keydown",onk);}
  function onk(e){if(e.key==="Escape")close();}
  m.querySelector(".cok").addEventListener("click",function(e){e.stopPropagation();close();});
  document.addEventListener("keydown",onk);
- document.addEventListener("pointerdown",function(e){if(e.target.closest&&e.target.closest("button,a,input,summary"))return;burst(e.clientX,e.clientY);until=Math.max(until,Date.now()+3000);go();});
+ function onTap(e){if(e.target.closest&&e.target.closest("button,a,input,summary"))return;if(++taps>=3)document.removeEventListener("pointerdown",onTap);burst(e.clientX,e.clientY);go();}
+ document.addEventListener("pointerdown",onTap);
  setTimeout(function(){try{m.querySelector(".cok").focus();}catch(e){}},50);
  go();
 }
